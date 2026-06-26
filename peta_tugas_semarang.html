@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cccd2ada27fdacbc8c4b1fc37598370a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cccd2ada27fdacbc8c4b1fc37598370a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cccd2ada27fdacbc8c4b1fc37598370a = L.map(
+                "map_cccd2ada27fdacbc8c4b1fc37598370a",
+                {
+                    center: [-6.9929, 110.42],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3fdd52aff416f7cd5da0617af995eafd = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3fdd52aff416f7cd5da0617af995eafd.addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var marker_d78246d60cd91f5bbefeeefe7b3142f8 = L.marker(
+                [-6.984, 110.4105],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_460e5b220cfd4fc0f38f487473dbf9d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b0fbce788a659fa8627c24f6b1c6731 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a61a20e7130757e59b948e530b7bfbf = $(`<div id="html_3a61a20e7130757e59b948e530b7bfbf" style="width: 100.0%; height: 100.0%;"><h4><b>Lawang Sewu</b></h4><i>Wisata Wisata Sejarah</i><br><br>Bangunan bersejarah peninggalan Belanda dengan banyak pintu.<br><br>Koordinat: (-6.9840, 110.4105)</div>`)[0];
+                popup_4b0fbce788a659fa8627c24f6b1c6731.setContent(html_3a61a20e7130757e59b948e530b7bfbf);
+            
+        
+
+        marker_d78246d60cd91f5bbefeeefe7b3142f8.bindPopup(popup_4b0fbce788a659fa8627c24f6b1c6731)
+        ;
+
+        
+    
+    
+            marker_d78246d60cd91f5bbefeeefe7b3142f8.bindTooltip(
+                `<div>
+                     Lawang Sewu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d78246d60cd91f5bbefeeefe7b3142f8.setIcon(icon_460e5b220cfd4fc0f38f487473dbf9d8);
+            
+    
+            var marker_1f22bc70a0c646f72d361f1e4853db4d = L.marker(
+                [-6.9929, 110.42],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_94cc1f67eef560eb1eb72598402d50af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ec7a18e4253dc1733e182334552452f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc4066fdab23900dd028969f6d99c31f = $(`<div id="html_cc4066fdab23900dd028969f6d99c31f" style="width: 100.0%; height: 100.0%;"><h4><b>Simpang Lima</b></h4><i>Wisata Landmark</i><br><br>Alun-alun pusat kota Semarang, tempat berkumpul populer.<br><br>Koordinat: (-6.9929, 110.4200)</div>`)[0];
+                popup_1ec7a18e4253dc1733e182334552452f.setContent(html_cc4066fdab23900dd028969f6d99c31f);
+            
+        
+
+        marker_1f22bc70a0c646f72d361f1e4853db4d.bindPopup(popup_1ec7a18e4253dc1733e182334552452f)
+        ;
+
+        
+    
+    
+            marker_1f22bc70a0c646f72d361f1e4853db4d.bindTooltip(
+                `<div>
+                     Simpang Lima
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f22bc70a0c646f72d361f1e4853db4d.setIcon(icon_94cc1f67eef560eb1eb72598402d50af);
+            
+    
+            var marker_579136faa75b96082bbe4c3d644568f1 = L.marker(
+                [-6.9892, 110.4452],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_ef0a4d44e8ca396d9fbd4d0586b00d1e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63f45a5da34b78ae8e8af1dbbf7e976c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_72803dc76e9295a22b561d9560d0ebe4 = $(`<div id="html_72803dc76e9295a22b561d9560d0ebe4" style="width: 100.0%; height: 100.0%;"><h4><b>Masjid Agung Jawa Tengah</b></h4><i>Tempat Ibadah (Umum)</i><br><br>Masjid besar dengan arsitektur megah dan menara pandang Asmaul Husna.<br><br>Koordinat: (-6.9892, 110.4452)</div>`)[0];
+                popup_63f45a5da34b78ae8e8af1dbbf7e976c.setContent(html_72803dc76e9295a22b561d9560d0ebe4);
+            
+        
+
+        marker_579136faa75b96082bbe4c3d644568f1.bindPopup(popup_63f45a5da34b78ae8e8af1dbbf7e976c)
+        ;
+
+        
+    
+    
+            marker_579136faa75b96082bbe4c3d644568f1.bindTooltip(
+                `<div>
+                     Masjid Agung Jawa Tengah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_579136faa75b96082bbe4c3d644568f1.setIcon(icon_ef0a4d44e8ca396d9fbd4d0586b00d1e);
+            
+    
+            var marker_4059a9b06fe649d5838345fbfff27838 = L.marker(
+                [-6.998, 110.403],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_5891b15b1367117f006e60cc6469b48c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f628e5ba3e82648342b4e7debb2cca37 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_415adc440c7445a0d758ee7fcb83bf4b = $(`<div id="html_415adc440c7445a0d758ee7fcb83bf4b" style="width: 100.0%; height: 100.0%;"><h4><b>Klenteng Sam Poo Kong</b></h4><i>Tempat Ibadah (Umum)</i><br><br>Klenteng bersejarah peninggalan Laksamana Cheng Ho.<br><br>Koordinat: (-6.9980, 110.4030)</div>`)[0];
+                popup_f628e5ba3e82648342b4e7debb2cca37.setContent(html_415adc440c7445a0d758ee7fcb83bf4b);
+            
+        
+
+        marker_4059a9b06fe649d5838345fbfff27838.bindPopup(popup_f628e5ba3e82648342b4e7debb2cca37)
+        ;
+
+        
+    
+    
+            marker_4059a9b06fe649d5838345fbfff27838.bindTooltip(
+                `<div>
+                     Klenteng Sam Poo Kong
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4059a9b06fe649d5838345fbfff27838.setIcon(icon_5891b15b1367117f006e60cc6469b48c);
+            
+    
+            var marker_57d4e85b90fda9876ca7deffd029032e = L.marker(
+                [-7.0375, 110.4875],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_f14cefafa5b0f9fbae3b74215d6bd771 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3b750fedc2fa59b47d46d1503199d28 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bb3e0fbfd3a1bb8d9807e2eeb053bfef = $(`<div id="html_bb3e0fbfd3a1bb8d9807e2eeb053bfef" style="width: 100.0%; height: 100.0%;"><h4><b>Brown Canyon</b></h4><i>Wisata Wisata Alam</i><br><br>Tebing bekas penambangan galian C yang unik menyerupai Grand Canyon.<br><br>Koordinat: (-7.0375, 110.4875)</div>`)[0];
+                popup_d3b750fedc2fa59b47d46d1503199d28.setContent(html_bb3e0fbfd3a1bb8d9807e2eeb053bfef);
+            
+        
+
+        marker_57d4e85b90fda9876ca7deffd029032e.bindPopup(popup_d3b750fedc2fa59b47d46d1503199d28)
+        ;
+
+        
+    
+    
+            marker_57d4e85b90fda9876ca7deffd029032e.bindTooltip(
+                `<div>
+                     Brown Canyon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57d4e85b90fda9876ca7deffd029032e.setIcon(icon_f14cefafa5b0f9fbae3b74215d6bd771);
+            
+    
+            var marker_0e26491b910f51848b3dc9b05480a37d = L.marker(
+                [-6.9718, 110.4255],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_e302d2752edb3ace60ba26671b823493 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d147c9bca77e475c53794d840bef356 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d54b69bd37e89b4e79143bc685a7739 = $(`<div id="html_1d54b69bd37e89b4e79143bc685a7739" style="width: 100.0%; height: 100.0%;"><h4><b>Lumpia Gang Lombok</b></h4><i>Kuliner</i><br><br>Menu Andalan: Salah satu tempat makan lumpia legendaris dan otentik di Semarang.<br><br>Koordinat: (-6.9718, 110.4255)</div>`)[0];
+                popup_5d147c9bca77e475c53794d840bef356.setContent(html_1d54b69bd37e89b4e79143bc685a7739);
+            
+        
+
+        marker_0e26491b910f51848b3dc9b05480a37d.bindPopup(popup_5d147c9bca77e475c53794d840bef356)
+        ;
+
+        
+    
+    
+            marker_0e26491b910f51848b3dc9b05480a37d.bindTooltip(
+                `<div>
+                     Lumpia Gang Lombok
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e26491b910f51848b3dc9b05480a37d.setIcon(icon_e302d2752edb3ace60ba26671b823493);
+            
+    
+            var marker_b9fab846399e3148999abcd4b896ac4d = L.marker(
+                [-6.969, 110.425],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_b701ebae1d0f4eb96b8731ade4d48dc8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5381d9bb7b6a9d306b735c7978b270df = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_334a66e109ca1a1f50d470c917c191a0 = $(`<div id="html_334a66e109ca1a1f50d470c917c191a0" style="width: 100.0%; height: 100.0%;"><h4><b>Kota Lama</b></h4><i>Wisata Wisata Sejarah</i><br><br>Kawasan cagar budaya dengan bangunan-bangunan kuno bergaya Eropa.<br><br>Koordinat: (-6.9690, 110.4250)</div>`)[0];
+                popup_5381d9bb7b6a9d306b735c7978b270df.setContent(html_334a66e109ca1a1f50d470c917c191a0);
+            
+        
+
+        marker_b9fab846399e3148999abcd4b896ac4d.bindPopup(popup_5381d9bb7b6a9d306b735c7978b270df)
+        ;
+
+        
+    
+    
+            marker_b9fab846399e3148999abcd4b896ac4d.bindTooltip(
+                `<div>
+                     Kota Lama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b9fab846399e3148999abcd4b896ac4d.setIcon(icon_b701ebae1d0f4eb96b8731ade4d48dc8);
+            
+    
+            var marker_18bf96538c022d1b5abb890991e5cf9c = L.marker(
+                [-6.9585, 110.3875],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_4a79d134a796bed7f934b3f6274c2495 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec5506f2b31655cb6c6bc301baafd105 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_231c9c43b7e9a5f24b239bec83e1ca06 = $(`<div id="html_231c9c43b7e9a5f24b239bec83e1ca06" style="width: 100.0%; height: 100.0%;"><h4><b>Pantai Marina</b></h4><i>Wisata Wisata Alam</i><br><br>Kawasan pantai rekreasi di bagian utara kota.<br><br>Koordinat: (-6.9585, 110.3875)</div>`)[0];
+                popup_ec5506f2b31655cb6c6bc301baafd105.setContent(html_231c9c43b7e9a5f24b239bec83e1ca06);
+            
+        
+
+        marker_18bf96538c022d1b5abb890991e5cf9c.bindPopup(popup_ec5506f2b31655cb6c6bc301baafd105)
+        ;
+
+        
+    
+    
+            marker_18bf96538c022d1b5abb890991e5cf9c.bindTooltip(
+                `<div>
+                     Pantai Marina
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_18bf96538c022d1b5abb890991e5cf9c.setIcon(icon_4a79d134a796bed7f934b3f6274c2495);
+            
+    
+            var marker_5021cd44d8e1cc292a4afc9a24bb7bc2 = L.marker(
+                [-7.278, 110.401],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_8709c3f5116c249cce031679a387b312 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff1ecbe3b7c959ab23b7c2056a6cef72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3af11912bbbd72f173f64d36d2b33415 = $(`<div id="html_3af11912bbbd72f173f64d36d2b33415" style="width: 100.0%; height: 100.0%;"><h4><b>Kampoeng Kopi Banaran</b></h4><i>Wisata Wisata Alam</i><br><br>Agrowisata kebun kopi dengan pemandangan dan restoran.<br><br>Koordinat: (-7.2780, 110.4010)</div>`)[0];
+                popup_ff1ecbe3b7c959ab23b7c2056a6cef72.setContent(html_3af11912bbbd72f173f64d36d2b33415);
+            
+        
+
+        marker_5021cd44d8e1cc292a4afc9a24bb7bc2.bindPopup(popup_ff1ecbe3b7c959ab23b7c2056a6cef72)
+        ;
+
+        
+    
+    
+            marker_5021cd44d8e1cc292a4afc9a24bb7bc2.bindTooltip(
+                `<div>
+                     Kampoeng Kopi Banaran
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5021cd44d8e1cc292a4afc9a24bb7bc2.setIcon(icon_8709c3f5116c249cce031679a387b312);
+            
+    
+            var marker_b929eda4feb9e9e4c1d723971947d421 = L.marker(
+                [-6.9715, 110.4235],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_f5b30410d1bc7076f28eb9068aa12e1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f70ae6b15e8040a27e9285469abdaf4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_afa8b80e2e2f3cf4874a3461cc28dc17 = $(`<div id="html_afa8b80e2e2f3cf4874a3461cc28dc17" style="width: 100.0%; height: 100.0%;"><h4><b>Toko Oen</b></h4><i>Kuliner</i><br><br>Menu Andalan: Restoran dan toko es krim legendaris sejak zaman kolonial.<br><br>Koordinat: (-6.9715, 110.4235)</div>`)[0];
+                popup_7f70ae6b15e8040a27e9285469abdaf4.setContent(html_afa8b80e2e2f3cf4874a3461cc28dc17);
+            
+        
+
+        marker_b929eda4feb9e9e4c1d723971947d421.bindPopup(popup_7f70ae6b15e8040a27e9285469abdaf4)
+        ;
+
+        
+    
+    
+            marker_b929eda4feb9e9e4c1d723971947d421.bindTooltip(
+                `<div>
+                     Toko Oen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b929eda4feb9e9e4c1d723971947d421.setIcon(icon_f5b30410d1bc7076f28eb9068aa12e1b);
+            
+    
+            var marker_ecd6a0fc2fc1efe5d2320de58c18baca = L.marker(
+                [-6.9823, 110.4135],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_edb84be2933042ae51abb5fe1cc11ef3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_31d4ca93661282859ffaa4396cbd2193 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b5951f3b706a37838f436c74e14dee6b = $(`<div id="html_b5951f3b706a37838f436c74e14dee6b" style="width: 100.0%; height: 100.0%;"><h4><b>Balai Kota Semarang</b></h4><i>Kantor Pemerintahan</i><br><br>Pusat pemerintahan kota Semarang.<br><br>Koordinat: (-6.9823, 110.4135)</div>`)[0];
+                popup_31d4ca93661282859ffaa4396cbd2193.setContent(html_b5951f3b706a37838f436c74e14dee6b);
+            
+        
+
+        marker_ecd6a0fc2fc1efe5d2320de58c18baca.bindPopup(popup_31d4ca93661282859ffaa4396cbd2193)
+        ;
+
+        
+    
+    
+            marker_ecd6a0fc2fc1efe5d2320de58c18baca.bindTooltip(
+                `<div>
+                     Balai Kota Semarang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ecd6a0fc2fc1efe5d2320de58c18baca.setIcon(icon_edb84be2933042ae51abb5fe1cc11ef3);
+            
+    
+            var marker_e139ce9994fce99b7f70fa9d34c91e4e = L.marker(
+                [-6.9685, 110.4278],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_3c441027c3746986e8f31667d1000003 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_586d30ef90c316c54604eeed4be2bee1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5331332e718d515bd87427f7cd94a795 = $(`<div id="html_5331332e718d515bd87427f7cd94a795" style="width: 100.0%; height: 100.0%;"><h4><b>Taman Srigunting</b></h4><i>Taman Kota</i><br><br>Taman ikonik di kawasan Kota Lama Semarang.<br><br>Koordinat: (-6.9685, 110.4278)</div>`)[0];
+                popup_586d30ef90c316c54604eeed4be2bee1.setContent(html_5331332e718d515bd87427f7cd94a795);
+            
+        
+
+        marker_e139ce9994fce99b7f70fa9d34c91e4e.bindPopup(popup_586d30ef90c316c54604eeed4be2bee1)
+        ;
+
+        
+    
+    
+            marker_e139ce9994fce99b7f70fa9d34c91e4e.bindTooltip(
+                `<div>
+                     Taman Srigunting
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e139ce9994fce99b7f70fa9d34c91e4e.setIcon(icon_3c441027c3746986e8f31667d1000003);
+            
+    
+            var marker_ae33b69c080340928a3c84bca18424a0 = L.marker(
+                [-6.9855, 110.392],
+                {
+}
+            ).addTo(map_cccd2ada27fdacbc8c4b1fc37598370a);
+        
+    
+            var icon_6412287e70ed1d5ab102a432f02d29a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_955806c07ec2e679b9110d9432b970bd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_94540a22915e3e5c59bbd6dc35ae19cf = $(`<div id="html_94540a22915e3e5c59bbd6dc35ae19cf" style="width: 100.0%; height: 100.0%;"><h4><b>Museum Ranggawarsita</b></h4><i>Museum</i><br><br>Museum sejarah dan kebudayaan Jawa Tengah.<br><br>Koordinat: (-6.9855, 110.3920)</div>`)[0];
+                popup_955806c07ec2e679b9110d9432b970bd.setContent(html_94540a22915e3e5c59bbd6dc35ae19cf);
+            
+        
+
+        marker_ae33b69c080340928a3c84bca18424a0.bindPopup(popup_955806c07ec2e679b9110d9432b970bd)
+        ;
+
+        
+    
+    
+            marker_ae33b69c080340928a3c84bca18424a0.bindTooltip(
+                `<div>
+                     Museum Ranggawarsita
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae33b69c080340928a3c84bca18424a0.setIcon(icon_6412287e70ed1d5ab102a432f02d29a9);
+            
+</script>
+</html>
